@@ -3,7 +3,7 @@
 This extension ensures that you can keep an eye on the number of clicks by the players.
 With the AntiAC module you can prevent the use of autoclickers!
 Should you find errors, you can report them at any time. If you can even fix the error yourself, you can send a pull request.
-[original-proekt](https://github.com/LukasILoveKOHL/Clicks-Anzahl)
+[original-projekt](https://github.com/LukasILoveKOHL/Clicks-Anzahl)
 
 ## Commands
 ```
