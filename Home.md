@@ -17,4 +17,7 @@ Should you find errors, you can report them at any time. If you can even fix the
 
 ### Download
 
+# Attention | Achtung
+### [PlugMan](https://dev.bukkit.org/projects/plugman) wird auf dem Server Benötigt. The plugin [PlugMan](https://dev.bukkit.org/projects/plugman) is required on the Server!
+
 [Click here to download current-version as jar](https://downloadserver.lvckyworld.net/public/click-count-release--1.2.jar)
