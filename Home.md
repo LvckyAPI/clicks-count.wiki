@@ -17,4 +17,4 @@ Should you find errors, you can report them at any time. If you can even fix the
 
 ### Download
 
-[Click here to download current-version as jar](https://downloadserver.lvckyworld.net/public/click-count-release.jar)
+[Click here to download current-version as jar](https://downloadserver.lvckyworld.net/public/click-count-release--1.2.jar)
